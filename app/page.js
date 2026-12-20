@@ -53,12 +53,12 @@ const CLIENT_CONFIG = {
   logoInitials: "SH",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJ1QazFlhxczkRYiCYQZg1My0",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Skin+Hub+Mobile+Clinic+Aparna+Tower+Vikas+Market+Dampier+Nagar+Mathura+Uttar+Pradesh",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/skin_hub_mtr?avpt=OGJhaG01MWNkdDAw",
+  facebookUrl: "https://www.facebook.com/share/19x7fwLnV8/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Skin+Hub+Mobile+Clinic+Aparna+Tower+Vikas+Market+Mathura+Uttar+Pradesh",
